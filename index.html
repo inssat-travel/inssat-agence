@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وكالة إنصات للسياحة والسفر | رحلات العمرة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-gold: #b8962e;
+            --glass: rgba(255, 255, 255, 0.1);
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url('https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=1920') no-repeat center center fixed;
+            background-size: cover;
+            color: var(--white);
+            line-height: 1.6;
+        }
+        .main-overlay {
+            background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        header { text-align: center; margin-bottom: 40px; }
+        
+        /* --- هنا تعديل حجم اللوغو --- */
+        .logo-area i {
+            font-size: 120px; /* هذا الرقم يتحكم في كبر اللوغو */
+            filter: drop-shadow(0 0 15px var(--gold));
+            margin-bottom: 20px;
+        }
+
+        .agency-title {
+            font-size: clamp(1.5rem, 5vw, 3rem);
+            color: var(--gold);
+            margin: 10px 0;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+        .booking-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 40px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            color: #333;
+        }
+        .booking-card h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+        .input-group { margin-bottom: 20px; position: relative; text-align: right; }
+        .input-group i {
+            position: absolute;
+            right: 15px;
+            top: 42px;
+            color: var(--gold);
+        }
+        label { display: block; margin-bottom: 8px; font-weight: 600; color: #555; }
+        input, select {
+            width: 100%;
+            padding: 12px 40px 12px 15px;
+            border: 2px solid #eee;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        input[type="file"] { padding: 10px; background: #f9f9f9; cursor: pointer; }
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(45deg, var(--gold), var(--dark-gold));
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.4s;
+            margin-top: 10px;
+        }
+        .footer-modern {
+            width: 100%;
+            max-width: 1100px;
+            margin-top: 60px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 30px;
+            padding: 40px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
+        .info-col h4 { color: var(--gold); margin-bottom: 20px; }
+        .social-pills { display: flex; gap: 15px; margin-top: 20px; }
+        .pill {
+            padding: 10px 20px;
+            border-radius: 50px;
+            background: var(--glass);
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .qr-container { display: flex; justify-content: center; gap: 20px; }
+        .qr-card { background: white; padding: 10px; border-radius: 15px; text-align: center; }
+        .qr-card img { width: 100px; height: 100px; }
+        @media (max-width: 768px) { .footer-grid { text-align: center; } .social-pills { justify-content: center; } .qr-container { flex-direction: row; } }
+    </style>
+</head>
+<body>
+<div class="main-overlay">
+    <header>
+       <div class="logo-area">
+    <div class="logo-area">
+    <img src="logo.png" alt="لوغو وكالة إنصات" style="width: 290px; height: auto; filter: drop-shadow(0 0 10px var(--gold));">
+</div>
+        <h1 class="agency-title">وكالة إنصات للسياحة والسفر</h1>
+        <p>خدمتكم شرف لنا.. طريقكم نحو البقاع المقدسة يبدأ من هنا</p>
+    </header>
+
+    <div class="booking-card">
+        <h2><i class="fas fa-calendar-check"></i> طلب حجز عمرة</h2>
+        <form action="https://formspree.io/f/meevvoak" method="POST" enctype="multipart/form-data">
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <div style="flex: 1; text-align: right;">
+                    <label>الاسم</label>
+                    <input type="text" name="first_name" placeholder="الاسم" required>
+                </div>
+                <div style="flex: 1; text-align: right;">
+                    <label>اللقب</label>
+                    <input type="text" name="last_name" placeholder="اللقب" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>رقم الهاتف</label>
+                <i class="fas fa-phone"></i>
+                <input type="tel" name="phone" placeholder="05 / 06 / 07" required>
+            </div>
+
+            <div class="input-group">
+                <label>الولاية</label>
+                <i class="fas fa-map-marker-alt"></i>
+                <select name="state" required>
+                    <option value="">اختر ولايتك</option>
+                     <option value="1">01 - أدرار</option>
+<option value="2">02 - الشلف</option>
+<option value="3">03 - الأغواط</option>
+<option value="4">04 - أم البواقي</option>
+<option value="5">05 - باتنة</option>
+<option value="6">06 - بجاية</option>
+<option value="7">07 - بسكرة</option>
+<option value="8">08 - بشار</option>
+<option value="9">09 - البليدة</option>
+<option value="10">10 - البويرة</option>
+<option value="11">11 - تمنراست</option>
+<option value="12">12 - تبسة</option>
+<option value="13">13 - تلمسان</option>
+<option value="14">14 - تيارت</option>
+<option value="15">15 - تيزي وزو</option>
+<option value="16">16 - الجزائر</option>
+<option value="17">17 - الجلفة</option>
+<option value="18">18 - جيجل</option>
+<option value="19">19 - سطيف</option>
+<option value="20">20 - سعيدة</option>
+<option value="21">21 - سكيكدة</option>
+<option value="22">22 - سيدي بلعباس</option>
+<option value="23">23 - عنابة</option>
+<option value="24">24 - قالمة</option>
+<option value="25">25 - قسنطينة</option>
+<option value="26">26 - المدية</option>
+<option value="27">27 - مستغانم</option>
+<option value="28">28 - المسيلة</option>
+<option value="29">29 - معسكر</option>
+<option value="30">30 - ورقلة</option>
+<option value="31">31 - وهران</option>
+<option value="32">32 - البيض</option>
+<option value="33">33 - إليزي</option>
+<option value="34">34 - برج بوعريريج</option>
+<option value="35">35 - بومرداس</option>
+<option value="36">36 - الطارف</option>
+<option value="37">37 - تندوف</option>
+<option value="38">38 - تسمسيلت</option>
+<option value="39">39 - الوادي</option>
+<option value="40">40 - خنشلة</option>
+<option value="41">41 - سوق أهراس</option>
+<option value="42">42 - تيبازة</option>
+<option value="43">43 - ميلة</option>
+<option value="44">44 - عين الدفلى</option>
+<option value="45">45 - النعامة</option>
+<option value="46">46 - عين تموشنت</option>
+<option value="47">47 - غرداية</option>
+<option value="48">48 - غليزان</option>
+<option value="49">49 - تميمون</option>
+<option value="50">50 - برج باجي مختار</option>
+<option value="51">51 - أولاد جلال</option>
+<option value="52">52 - بني عباس</option>
+<option value="53">53 - إن صالح</option>
+<option value="54">54 - إن قزام</option>
+<option value="55">55 - تقرت</option>
+<option value="56">56 - جانت</option>
+<option value="57">57 - المغير</option>
+<option value="58">58 - المنيعة</option>
+<option value="59">59 - بوسعادة</option>
+<option value="60">60 - بريكة</option>
+<option value="61">61 - قصر الشلالة</option>
+<option value="62">62 - مسعد</option>
+<option value="63">63 - لبيض سيدي الشيخ</option>
+<option value="64">64 - بوسغون</option>
+<option value="65">65 - عين وسارة</option>
+<option value="66">66 - العلمة</option>
+<option value="67">67 - فرجيوي</option>
+<option value="68">68 - عفلو</option>
+<option value="69">69 - عين صالح</option> 
+                </select>
+            </div>
+
+         
+
+            <button type="submit" class="submit-btn">إرسال الطلب الآن</button>
+        </form>
+    </div>
+
+    <footer class="footer-modern">
+        <div class="footer-grid">
+            <div class="info-col">
+                <h4>📍 موقعنا</h4>
+                <p>الجزائر، عين الدفلى، حي العقيد بونعامة</p>
+                <p>0550056941 | 0772930174</p>
+                <p>inssatomra@gmail.com</p>
+            </div>
+
+            <div class="info-col">
+                <h4>🔗 تابعونا</h4>
+                <div class="social-pills">
+                    <a href="https://www.facebook.com/inssattravel" class="pill" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    <a href="https://www.instagram.com/inssattravel/" class="pill" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+
+            <div class="info-col qr-section">
+                <h4>📱 الحجز السريع</h4>
+                <div class="qr-container">
+                    <div class="qr-card">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/inssattravel" alt="Facebook QR">
+                        <p>فيسبوك</p>
+                    </div>
+                    <div class="qr-card">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.instagram.com/inssattravel/" alt="Instagram QR">
+                        <p>إنستغرام</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
